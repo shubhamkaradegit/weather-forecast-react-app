@@ -9,7 +9,7 @@ export default function SearchBox({ updateInfo }) {
     let [error, setError] = useState(false);
     const API_URL = "https://api.openweathermap.org/data/2.5/weather";
     // eslint-disable-next-line no-undef
-    const API_KEY = process.env.REACT_APP_WEATHER_API_KEY;
+    const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
     let getWeatherInfo = async () => {
         // eslint-disable-next-line no-useless-catch
